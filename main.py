@@ -2,7 +2,7 @@ import smtplib
 import datetime as dt
 import random
 
-MY_EMAIL = "donavan.mohaloe@gmail.com"
+MY_EMAIL = "my_email@gmial.com"
 MY_PASSWORD = "uaxhphimlvuubjji"
 
 now = dt.datetime.now()
@@ -24,7 +24,7 @@ if weekday == 5 :
 
 # import smtplib
 #
-# my_email = "donavan.mohaloe@gmail.com"
+# my_email = "my_email@gmial.com"
 # password = "uaxhphimlvuubjji"
 #
 # with smtplib.SMTP("smtp.gmail.com", 587) as connection:
@@ -32,7 +32,7 @@ if weekday == 5 :
 #     connection.login(user=my_email, password=password)
 #     connection.sendmail(
 #         from_addr=my_email,
-#         to_addrs="donavan.mohaloe@gmail.com",
+#         to_addrs="my_email@gmial.com",
 #         msg="Subject:Hello\n\nThis is the body of my email."
 #     )
 
@@ -45,4 +45,5 @@ if weekday == 5 :
 # print(day_of_week)
 #
 # date_of_birth = dt.datetime(year= 1996, month= 12, day= 22, hour=4)
+
 # print(date_of_birth)
